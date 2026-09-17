@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sand: #f2e8d0;
+  --sand-rgb: 242, 232, 208;
+  --sand-dark: #e6d9b8;
+  --teal: #6e2f52;
+  --teal-dark: #441b34;
+  --ink: #171717;
+  --secondary: #77736b;
+  --surface: #ffffff;
+}
+
+body {
+  background-color: var(--sand);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: 'DM Serif Display', serif;
+}
+
+/* Крупная буквица в начале статьи, как в книгах */
+.article-content::first-letter {
+  font-family: 'DM Serif Display', serif;
+  font-size: 4.2rem;
+  line-height: 0.75;
+  float: left;
+  padding-right: 10px;
+  padding-top: 4px;
+  color: var(--teal);
+}
